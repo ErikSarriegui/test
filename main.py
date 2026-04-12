@@ -9,7 +9,7 @@ HTML = """
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
+  <title>Hola Mundo</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -18,7 +18,7 @@ HTML = """
       display: flex;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      background: linear-gradient(135deg, #1a0000, #3d0a0a, #1c0505);
       font-family: 'Segoe UI', system-ui, sans-serif;
       color: #fff;
       overflow: hidden;
@@ -47,7 +47,7 @@ HTML = """
       font-size: clamp(2.5rem, 6vw, 4rem);
       font-weight: 800;
       letter-spacing: -1px;
-      background: linear-gradient(90deg, #a78bfa, #60a5fa, #34d399);
+      background: linear-gradient(90deg, #f87171, #fb923c, #fbbf24);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -101,8 +101,8 @@ HTML = """
 <body>
   <div class="card">
     <span class="emoji">👋</span>
-    <h1>Hello, World!</h1>
-    <p>Welcome to my FastAPI app</p>
+    <h1>¡Hola, Mundo!</h1>
+    <p>Bienvenido a mi aplicación FastAPI</p>
     <div class="dots">
       <div class="dot"></div>
       <div class="dot"></div>
